@@ -17,6 +17,8 @@ A good present for the person who has everything is one that feels considerate a
 
 The Go Nails E-Gift Card, a digital nail salon gift card, is built for that.
 
+A head start on year-end gifting allows you to choose with care instead of in a hurry.
+
 ## Warmth in a Small Ritual
 
 A relaxed pedicure or a neat manicure can make the season feel gentler.

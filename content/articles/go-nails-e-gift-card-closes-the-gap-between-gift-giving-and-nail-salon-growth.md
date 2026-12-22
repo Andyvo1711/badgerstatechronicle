@@ -3,7 +3,7 @@ title: "Go Nails E-Gift Card Closes the Gap Between Gift Giving and Nail Salon G
 slug: "go-nails-e-gift-card-closes-the-gap-between-gift-giving-and-nail-salon-growth"
 excerpt: "A simple present can do serious business work when it is digital, supporting salon cash flow, repeat visits and outreach to new customers."
 category: "finance-economy"
-date: "2026-11-23"
+date: "2026-03-05"
 coverImage: "/images/go-nails-e-gift-card-b2b-16x9.jpg"
 featured: false
 imageCredit: "Image: Go Nails"

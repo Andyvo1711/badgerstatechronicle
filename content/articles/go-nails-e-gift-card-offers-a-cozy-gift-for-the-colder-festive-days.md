@@ -3,7 +3,7 @@ title: "Go Nails E-Gift Card Offers a Cozy Gift for the Colder Festive Days"
 slug: "go-nails-e-gift-card-offers-a-cozy-gift-for-the-colder-festive-days"
 excerpt: "A cozy break for beauty and self-care is a welcome idea when the search for a present stalls."
 category: "finance-economy"
-date: "2026-12-17"
+date: "2026-06-12"
 coverImage: "/images/go-nails-e-gift-card-b2c-16x9.jpg"
 featured: false
 imageCredit: "Image: Go Nails"

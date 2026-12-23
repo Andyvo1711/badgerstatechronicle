@@ -5,7 +5,7 @@ excerpt: "The university is rolling out a new program to embed artificial intell
 category: "education"
 date: "2026-07-24"
 coverImage: "https://images.unsplash.com/photo-1758270705290-62b6294dd044?q=80&w=1600&auto=format&fit=crop"
-featured: true
+featured: false
 imageCredit: "Photo: Unsplash/Vitaly Gariev"
 ---
 

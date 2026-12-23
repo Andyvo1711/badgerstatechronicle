@@ -5,7 +5,7 @@ excerpt: "The flagship placed 34th overall and jumped 23 spots on the best value
 category: "education"
 date: "2026-09-22"
 coverImage: "/images/news/uw-madison-rises-us-news-rankings-2027.jpg"
-featured: false
+featured: true
 imageCredit: "Photo: UW–Madison"
 ---
 
